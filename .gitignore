@@ -1,0 +1,19 @@
+# Internal agent playbook for the Grok sandbox. Not part of the app.
+AGENTS.md
+
+node_modules
+.node_modules.lock
+dist
+.output
+.vercel
+.tanstack
+artifacts
+screenshots
+*.log
+.DS_Store
+.env
+.env.*
+
+# Grok sandbox internals. Keep the auth flag the app actually reads.
+.grok/*
+!.grok/app-env.json

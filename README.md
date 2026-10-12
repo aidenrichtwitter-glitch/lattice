@@ -1,0 +1,44 @@
+# Lattice
+
+Adjustable SOL perpetual leverage-grid desk. Every number on the screen is a control: leverage (1×–1000×), margin and notional, grid bounds, spacing, per-level size, stop, and max loss. Drag a line on the chart and the linked stat updates. The desk walks real SOL hourly candles and reports fills, fees, funding, drawdown, and liquidation.
+
+This is a research simulator. It does not send orders.
+
+## What you can change
+
+- **Leverage** up to 1000×. Drag the liquidation line and leverage solves backward from the book.
+- **Size** as margin, notional, or SOL. Editing one rescales the others.
+- **Grid** lower/upper bounds, level count, arithmetic or geometric spacing, even / skew / custom weights. Each ladder row has its own price and amount.
+- **Stop and max loss.** Edit either one and the other follows, including fees.
+- **Side** long, short, or neutral.
+- **Fees, funding, maintenance margin, and lookback.**
+- **Find best** scans leverage, level count, and range, then applies the top setup.
+
+Live tape comes from the [Hyperliquid info API](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint) (`SOL` 1h candles). If that request fails, the desk falls back to the bundled snapshot in `src/lib/sol-hourly-snapshot.ts`. Desk state persists in `localStorage` (`lattice-desk-v2`).
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+Dev server listens on port `8080`. Production check:
+
+```bash
+npm run typecheck
+npm run build
+```
+
+## Layout
+
+| Path | Role |
+| --- | --- |
+| `src/lib/engine.ts` | Quotes, liquidation math, candle-path simulation, setup ranking |
+| `src/lib/desk-state.ts` | Desk state, bounds fitting, local persistence |
+| `src/lib/tape.ts` | Server function that loads live hourly candles |
+| `src/components/desk/` | Chart, ladder, and the control desk |
+
+## License
+
+[MIT](LICENSE).
