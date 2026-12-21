@@ -42,3 +42,5 @@ npm run build
 ## License
 
 [MIT](LICENSE).
+
+Built by [OpenGrid](https://opengrid.us) — [Documentation](https://docs.opengrid.us/) | [Free Solana Paper Leverage](https://opengrid.us/paper-leverage).
