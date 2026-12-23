@@ -43,4 +43,13 @@ npm run build
 
 [MIT](LICENSE).
 
-Built by [OpenGrid](https://opengrid.us) — [Documentation](https://docs.opengrid.us/) | [Free Solana Paper Leverage](https://opengrid.us/paper-leverage).
+## Related tools & docs
+
+- [OpenGrid](https://opengrid.us) — non-custodial automated grid trading; Solana is live via Jupiter.
+- [Documentation](https://docs.opengrid.us/)
+- [Free Solana Paper Leverage](https://opengrid.us/paper-leverage) — paper leverage on Solana devnet, reverse-engineered from Jupiter Perps.
+- [Free Solana Paper Leverage guide](https://docs.opengrid.us/articles/92-free-solana-paper-leverage-jupiter-perps-devnet.html)
+- [Perps liquidation calculator](https://docs.opengrid.us/tools/perps-liquidation-calculator.html)
+- [Grid and perps formula cheat sheet](https://docs.opengrid.us/tools/grid-and-perps-formula-cheat-sheet.html)
+
+Built by [OpenGrid](https://opengrid.us).
